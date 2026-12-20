@@ -1,0 +1,13 @@
+architecture,RBP,carbon,replicate,plate,sample,source,sheet,curve_status,n_readings,start_min,end_min,AUC,Glu_mean,deltaAUC,baseline_deltaAUC,double_deltaAUC
+AAA,SHARPRRM1,Gal,1,P001,Gal_KSY1SHARPRRM1_KSY2AAA_r1,examples/example_OD600.csv,,complete,31,0.0,600.0,276.0,378.0,-102.0,-16.0,-86.0
+AAA,SHARPRRM1,Gal,2,P001,Gal_KSY1SHARPRRM1_KSY2AAA_r2,examples/example_OD600.csv,,complete,31,0.0,600.0,272.0,378.0,-106.0,-16.0,-90.0
+AAA,SHARPRRM1,Gal,3,P001,Gal_KSY1SHARPRRM1_KSY2AAA_r3,examples/example_OD600.csv,,complete,31,0.0,600.0,161.9,378.0,-216.1,-16.0,-200.1
+AAA,none,Gal,1,P001,Gal_KSY1none_KSY2AAA_r1,examples/example_OD600.csv,,complete,31,0.0,600.0,352.0,376.0,-24.0,-16.0,-8.0
+AAA,none,Gal,2,P001,Gal_KSY1none_KSY2AAA_r2,examples/example_OD600.csv,,complete,31,0.0,600.0,348.0,376.0,-28.0,-16.0,-12.0
+AAA,none,Gal,3,P001,Gal_KSY1none_KSY2AAA_r3,examples/example_OD600.csv,,complete,31,0.0,600.0,344.0,376.0,-32.0,-16.0,-16.0
+none,SHARPRRM1,Gal,1,P001,Gal_KSY1SHARPRRM1_KSY2none_r1,examples/example_OD600.csv,,complete,31,0.0,600.0,344.0,376.0,-32.0,-16.0,-16.0
+none,SHARPRRM1,Gal,2,P001,Gal_KSY1SHARPRRM1_KSY2none_r2,examples/example_OD600.csv,,complete,31,0.0,600.0,340.0,376.0,-36.0,-16.0,-20.0
+none,SHARPRRM1,Gal,3,P001,Gal_KSY1SHARPRRM1_KSY2none_r3,examples/example_OD600.csv,,complete,31,0.0,600.0,336.0,376.0,-40.0,-16.0,-24.0
+none,none,Gal,1,P001,Gal_KSY1none_KSY2none_r1,examples/example_OD600.csv,,complete,31,0.0,600.0,364.0,376.0,-12.0,-16.0,4.0
+none,none,Gal,2,P001,Gal_KSY1none_KSY2none_r2,examples/example_OD600.csv,,complete,31,0.0,600.0,360.0,376.0,-16.0,-16.0,0.0
+none,none,Gal,3,P001,Gal_KSY1none_KSY2none_r3,examples/example_OD600.csv,,complete,31,0.0,600.0,356.0,376.0,-20.0,-16.0,-4.0

@@ -1,0 +1,4 @@
+architecture,RBP,threshold,replicate,Glu_time,Gal_time,Glu_plate,Gal_plate,plate_status,deltaT_matched,deltaT_mean_glu,RNA_only,fusion_only,baseline,expected,I_matched,I_mean_glu,status
+AAA,SHARPRRM1,0.4,1,150.0,280.0,P001,P001,same_plate,130.0,127.5,35.0,45.0,20.0,60.0,70.0,67.5,evaluable
+AAA,SHARPRRM1,0.4,2,155.00000000000003,285.0,P001,P001,same_plate,129.99999999999997,132.5,35.0,45.0,20.0,60.0,69.99999999999997,72.5,evaluable
+AAA,SHARPRRM1,0.4,3,,,P001,P001,same_plate,,,35.0,45.0,20.0,60.0,,,evaluable

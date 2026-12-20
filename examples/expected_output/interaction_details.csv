@@ -1,0 +1,2 @@
+architecture,RBP,threshold,observed,RNA_only,fusion_only,baseline,expected,interaction,status,category,cutoff_min,approx_SE,n_matched,matched_mean,matched_SD,n_mean_glu,mean_glu_mean
+AAA,SHARPRRM1,0.4,130.0,35.0,45.0,20.0,60.0,70.0,evaluable,positive,50,7.905694150420953,2,69.99999999999999,2.0097183471152322e-14,2,70.0
